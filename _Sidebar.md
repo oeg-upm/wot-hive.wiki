@@ -5,5 +5,5 @@
   * [Read/Write triplestore configuration](https://github.com/oeg-upm/wot-hive/wiki/Configuration#reading-and-writing-only-the-triplestore-configuration)
   * [Read/Write service configuration](https://github.com/oeg-upm/wot-hive/wiki/Configuration#reading-and-writing-only-the-service-configuration)
   * [Read/Write validation configuration](https://github.com/oeg-upm/wot-hive/wiki/Configuration#reading-and-writing-only-the-validation-configuration)
-  * [Read/Write general configuration](https://github.com/oeg-upm/wot-hive/wiki/Configuration#reading-and-writing-only-the-triplestore-configuration)
+  * [Read/Write general configuration](https://github.com/oeg-upm/wot-hive/wiki/Configuration#reading-and-writing-the-current-configuration)
 
