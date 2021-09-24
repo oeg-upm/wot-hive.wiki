@@ -36,15 +36,19 @@ The SPARQL endpoint provides the results of the queries in different formats dep
 
 
 ### An example
+
 For this example let's use the following SPARQL query that retrieves all the titles of the Thing Descriptions stored:
-```
+
+````
 PREFIX td: <https://www.w3.org/2019/wot/td#> 
 PREFIX dc: <http://purl.org/dc/terms/>
 SELECT ?title {
 	?s dc:title ?title .
 }
-```
-#### SPARQL via GET
+````
+
+#### SPARQL via GET
+
 In order to send the SPARQL query a client must follow these steps:
 1. Encode the query as a URL, for the previous query example:
 > PREFIX%20td%3A%20%3Chttps%3A%2F%2Fwww.w3.org%2F2019%2Fwot%2Ftd%23%3E%20%0APREFIX%20dc%3A%20%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0ASELECT%20%3Ftitle%20%7B%0A%09%3Fs%20dc%3Atitle%20%3Ftitle%20.%0A%7D
@@ -53,7 +57,7 @@ In order to send the SPARQL query a client must follow these steps:
 
 As a result, the query will output the titles found.
 
-#### SPARQL via POST urlencoded
+#### SPARQL via POST urlencoded
 In order to send the SPARQL query a client must follow these steps:
 1. Encode the query as a URL, for the previous query example:
 > PREFIX%20td%3A%20%3Chttps%3A%2F%2Fwww.w3.org%2F2019%2Fwot%2Ftd%23%3E%20%0APREFIX%20dc%3A%20%3Chttp%3A%2F%2Fpurl.org%2Fdc%2Fterms%2F%3E%0ASELECT%20%3Ftitle%20%7B%0A%09%3Fs%20dc%3Atitle%20%3Ftitle%20.%0A%7D
@@ -63,7 +67,7 @@ In order to send the SPARQL query a client must follow these steps:
 As a result, the query will output the titles found.
 
 
-#### SPARQL via POST directly
+#### SPARQL via POST directly
 In order to send the SPARQL query a client must send a `POST` request to the SPARQL endpoint including the query in the body, in addition include the header `Content-Type` with `application/sparql-query`:
 > POST /api/search/sparql
 
