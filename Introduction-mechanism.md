@@ -1,0 +1,1 @@
+The WoT Hive directory implements the [well-known URI introduction mechanism](https://www.w3.org/TR/wot-discovery/#introduction-well-known).
