@@ -1,0 +1,5 @@
+# Introduction mechanism (coming soon)
+# Thing Descriptions CRUD (coming soon)
+# WoT Hive configuration (coming soon)
+# Validation of Thing Descriptions (coming soon)
+# Events (coming soon)
