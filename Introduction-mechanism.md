@@ -6,4 +6,4 @@ In order to access the self description of the WoT Hive a `GET` request at `/.we
 
 ### Enabling/modifying the self description
 
-The WoT Hive publishes the self description allocated in its root file directory called `self-description.json`. If this file is not allocated in such file directory then the introduction mechanism will be disable and any `GET` request at `/.well-known/wot-thing-description` will return a code `404` with an error message. 
+The WoT Hive publishes the self description allocated in its root file directory called `self-description.json`. If this file is not allocated in such file directory then the introduction mechanism will be disabled and any `GET` request at `/.well-known/wot-thing-description` will return a code `404` with an error message. 
